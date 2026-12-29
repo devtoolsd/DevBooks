@@ -8,3 +8,4 @@
 - **[The Clean Coder](https://www.amazon.com/Clean-Coder-Conduct-Professional-Programmers/dp/0137081073)** - *Robert C. Martin* - *2011* - Professionalism, estimates, pressure, and how to behave when things go wrong.
 - **[Software Engineering at Google](https://abseil.io/resources/swe-book)** - *Winters, Manshreck, Wright* - *2020* - How Google thinks about maintainability, testing, and operating at scale — free online.
 - **[Thinking in Systems](https://www.chelseagreen.com/product/thinking-in-systems/)** - *Donella Meadows* - *2008* - Systems thinking fundamentals — applies to codebases, teams, and organizations alike.
+- **[High Output Software Engineering](https://leomax.fyi/book/)** - *Leonardo Max Almeida* - *2026* - Helps engineers on product teams decide what is worth building, weigh trade-offs, and communicate decisions effectively.
